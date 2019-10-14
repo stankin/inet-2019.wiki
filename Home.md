@@ -44,4 +44,4 @@ _**Подготовка к экзамену:**_
 * [http://www.sublimetext.com/](http://www.sublimetext.com/)
 
 ## Домашняя страница песочницы лабораторных работ по курсу ИТ:
-[Основной репозиторий](https://github.com/stankin/inet-2018)
+[Основной репозиторий](https://github.com/stankin/inet-2019)
