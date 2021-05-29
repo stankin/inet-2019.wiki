@@ -1,8 +1,8 @@
 ## Понятия образования, обучения, подготовки
 
-[◀️](https://github.com/stankin/inet-2019/wiki/pedagogical12 "Предыдущий реферат (12)")
+[◀️](https://github.com/stankin/inet-2019/wiki/pedagogical13 "Предыдущий реферат (13)")
 Реферат к вопросам зачета по [педагогической практике](https://github.com/stankin/design-1/wiki/pedagogical) 1 курса магистратуры
-[▶️](https://github.com/stankin/inet-2019/wiki/pedagogical14 "Следующий реферат (14)") 
+[▶️](https://github.com/stankin/inet-2019/wiki/pedagogical15 "Следующий реферат (15)") 
 
 ### Выполнил: _Булавин А.С. (ИДМ-20-05)_, _Ермаков А.Д. (ИДМ-20-05)_
 
