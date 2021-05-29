@@ -1,9 +1,9 @@
 ## Понятие критического пути, основные методы расчета и управления сроками проекта 
 
-[◀️](https://github.com/stankin/inet-2019/wiki/pedagogical04 "Предыдущий реферат (05)")
+[◀️](https://github.com/stankin/inet-2019/wiki/pedagogical05 "Предыдущий реферат (05)")
 Реферат к вопросам зачета по [педагогической практике](
 https://github.com/stankin/design-1/wiki/pedagogical) 1 курса магистратуры
-[▶️](https://github.com/stankin/inet-2019/wiki/pedagogical06 "Следующий реферат (07)") 
+[▶️](https://github.com/stankin/inet-2019/wiki/pedagogical07 "Следующий реферат (07)") 
 
 ### Выполнил: Прокина Екатерина, ИДМ-20-05
 
