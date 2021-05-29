@@ -1,7 +1,7 @@
 ## Понятие ключевого показателя эффективности, использование формальных показателей в организации коллективной работы
 
-[◀️](https://github.com/stankin/inet-2019/wiki/pedagogical08 "Предыдущий реферат (09)")
+[◀️](https://github.com/stankin/inet-2019/wiki/pedagogical09 "Предыдущий реферат (09)")
 Реферат к вопросам зачета по [педагогической практике](https://github.com/stankin/design-1/wiki/pedagogical) 1 курса магистратуры
-[▶️](https://github.com/stankin/inet-2019/wiki/pedagogical10 "Следующий реферат (11)") 
+[▶️](https://github.com/stankin/inet-2019/wiki/pedagogical11 "Следующий реферат (11)") 
 
 ### Выполнил: ???
