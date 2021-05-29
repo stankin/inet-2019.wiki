@@ -1,7 +1,9 @@
 ## Понятия проблемы, метода, результата
 
+[◀️](https://github.com/stankin/inet-2019/wiki/pedagogical19 "Предыдущий реферат (19)")
 Реферат к вопросам зачета по [педагогической практике](
 https://github.com/stankin/design-1/wiki/pedagogical) 1 курса магистратуры
+[▶️](https://github.com/stankin/inet-2019/wiki/pedagogical21 "Следующий реферат (21)") 
 
 ### Выполнил: Ермолаев Владислав ИДМ-20-05
 
